@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ServisIT – Layanan Servis Komputer</title>
+<meta name="description" content="Servis laptop, desktop, printer, dan monitor dengan status yang bisa dipantau dari awal sampai selesai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="#beranda"><span class="led"></span>ServisIT</a>
+  <nav aria-label="Menu utama">
+    <a href="#layanan">Layanan</a>
+    <a href="#alur">Alur servis</a>
+    <a href="#teknisi">Teknisi</a>
+    <a href="#kontak" class="btn btn-small">Ajukan servis</a>
+  </nav>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="beranda">
+  <div class="hero-text">
+    <h1>Komputer rusak?<br>Pantau servisnya sampai selesai.</h1>
+    <p>Serahkan laptop, desktop, printer, atau monitor Anda. Setiap perubahan status tercatat, jadi Anda selalu tahu perangkat sedang di tahap mana.</p>
+    <div class="actions">
+      <a href="#kontak" class="btn">Ajukan servis</a>
+      <a href="#layanan" class="btn btn-ghost">Lihat estimasi biaya</a>
+    </div>
+  </div>
+
+  <article class="tiket" aria-label="Contoh tiket servis">
+    <div class="tiket-head">
+      <span>Tiket servis #0007</span>
+      <span class="badge badge-proses">diproses</span>
+    </div>
+    <dl>
+      <dt>Perangkat</dt><dd>Laptop Asus X441U</dd>
+      <dt>Keluhan</dt><dd>Layar sering mati sendiri</dd>
+      <dt>Diagnosa</dt><dd>Overheating, pasta CPU perlu diganti</dd>
+      <dt>Teknisi</dt><dd>Rudi Hartono (Hardware)</dd>
+      <dt>Estimasi</dt><dd>Rp200.000</dd>
+    </dl>
+    <ol class="lacak" aria-label="Status servis">
+      <li class="done">Diajukan</li>
+      <li class="now">Diproses</li>
+      <li>Selesai</li>
+    </ol>
+  </article>
+</section>
+
+<!-- LAYANAN -->
+<section class="section" id="layanan">
+  <div class="section-head">
+    <h2>Jenis kerusakan dan estimasi biaya</h2>
+    <p>Estimasi awal berdasarkan katalog kami. Biaya akhir ditentukan setelah teknisi mendiagnosa perangkat.</p>
+  </div>
+
+  <div class="tabs">
+    <input type="radio" name="kat" id="k-semua" checked>
+    <input type="radio" name="kat" id="k-hardware">
+    <input type="radio" name="kat" id="k-software">
+    <input type="radio" name="kat" id="k-jaringan">
+    <div class="tab-labels">
+      <label for="k-semua">Semua</label>
+      <label for="k-hardware">Hardware</label>
+      <label for="k-software">Software</label>
+      <label for="k-jaringan">Jaringan</label>
+    </div>
+
+    <ul class="katalog">
+      <li data-k="hardware"><div><h3>Kerusakan keyboard</h3><p>Tombol tidak responsif atau rusak fisik.</p></div><b>Rp250.000</b></li>
+      <li data-k="hardware"><div><h3>Kerusakan hard disk</h3><p>Bad sector atau bunyi klik berlebihan.</p></div><b>Rp500.000</b></li>
+      <li data-k="hardware"><div><h3>Layar retak</h3><p>LCD pecah atau muncul garis di layar.</p></div><b>Rp1.500.000</b></li>
+      <li data-k="hardware"><div><h3>Overheating</h3><p>Suhu CPU tinggi, pasta perlu diganti.</p></div><b>Rp200.000</b></li>
+      <li data-k="software"><div><h3>Sistem operasi crash</h3><p>Blue screen atau boot loop.</p></div><b>Rp200.000</b></li>
+      <li data-k="software"><div><h3>Virus atau malware</h3><p>Sistem terinfeksi, perlu instal ulang.</p></div><b>Rp150.000</b></li>
+      <li data-k="software"><div><h3>Aplikasi tidak berjalan</h3><p>Crash saat dibuka atau dependency hilang.</p></div><b>Rp100.000</b></li>
+      <li data-k="jaringan"><div><h3>WiFi tidak terdeteksi</h3><p>Driver bermasalah atau kartu WiFi rusak.</p></div><b>Rp175.000</b></li>
+      <li data-k="jaringan"><div><h3>Lambat saat browsing</h3><p>Pemeriksaan DNS dan kabel jaringan.</p></div><b>Rp100.000</b></li>
+      <li data-k="jaringan"><div><h3>Tidak bisa print lewat jaringan</h3><p>Konfigurasi IP printer salah.</p></div><b>Rp125.000</b></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ALUR -->
+<section class="section section-dark" id="alur">
+  <div class="section-head">
+    <h2>Empat status, selalu tercatat</h2>
+    <p>Setiap perubahan status disimpan beserta waktu dan nama yang mengubahnya.</p>
+  </div>
+  <ol class="alur">
+    <li><span class="dot d-ajukan"></span><h3>Diajukan</h3><p>Keluhan masuk dan perangkat diterima. Teknisi belum tentu ditugaskan.</p></li>
+    <li><span class="dot d-proses"></span><h3>Diproses</h3><p>Teknisi mendiagnosa dan memperbaiki. Estimasi biaya diperbarui.</p></li>
+    <li><span class="dot d-selesai"></span><h3>Selesai</h3><p>Perangkat siap diambil. Status ini tidak bisa dibatalkan.</p></li>
+    <li><span class="dot d-batal"></span><h3>Dibatalkan</h3><p>Servis dihentikan atas permintaan. Riwayatnya tetap tersimpan.</p></li>
+  </ol>
+</section>
+
+<!-- TEKNISI -->
+<section class="section" id="teknisi">
+  <div class="section-head">
+    <h2>Teknisi kami</h2>
+    <p>Setiap servis ditangani teknisi sesuai bidangnya.</p>
+  </div>
+  <div class="tim">
+    <article><span class="avatar">RH</span><h3>Fevilya Tatara</h3><p>Hardware</p><span class="badge badge-aktif">aktif</span></article>
+    <article><span class="avatar">JS</span><h3>Joko Susilo</h3><p>Software</p><span class="badge badge-aktif">aktif</span></article>
+    <article><span class="avatar">MS</span><h3>Maya Sari</h3><p>Jaringan</p><span class="badge badge-aktif">aktif</span></article>
+    <article><span class="avatar">SW</span><h3>Sri Wahyuni</h3><p>Software</p><span class="badge badge-aktif">aktif</span></article>
+  </div>
+</section>
+
+<!-- KONTAK -->
+<section class="section kontak" id="kontak">
+  <div class="section-head">
+    <h2>Ajukan servis</h2>
+    <p>Isi data berikut. Kami akan menghubungi Anda untuk mengatur pengantaran perangkat.</p>
+  </div>
+  <form action="simpan.php" method="post">
+    <label>Nama
+        <input type="text" name="nama" required>
+    </label>
+    <label>No. Telepon
+        <input type="tel" name="no_telepon" required>
+    </label>
+    <label>Email
+        <input type="email" name="email" required>
+    </label>
+    <label>Alamat
+        <textarea name="alamat" rows="2"></textarea>
+    </label>
+    <label>Jenis Perangkat
+        <select name="jenis" required>
+            <option value="Laptop">Laptop</option>
+            <option value="Desktop">Desktop</option>
+            <option value="Printer">Printer</option>
+            <option value="Monitor">Monitor</option>
+        </select>
+    </label>
+    <label>Merek
+        <input type="text" name="merek"
+               placeholder="Contoh: Asus" required>
+    </label>
+    <label>Model
+        <input type="text" name="model"
+               placeholder="Contoh: X441U">
+    </label>
+    <label>Nomor Seri
+        <input type="text" name="nomor_seri" required>
+    </label>
+    <label class="full">Keluhan
+        <textarea name="keluhan" rows="4" required></textarea>
+    </label>
+    <button type="submit" class="btn full">
+        Kirim Pengajuan
+    </button>
+  </form>
+      <select name="jenis">
+        <option>Laptop</option><option>Desktop</option><option>Printer</option><option>Monitor</option>
+      </select>
+    </label>
+    <label>Merek dan model<input type="text" name="model" placeholder="Contoh: Asus X441U"></label>
+    <label>Nomor seri<input type="text" name="nomor_seri" required></label>
+    <label class="full">Keluhan<textarea name="keluhan" rows="4" required></textarea></label>
+    <button type="submit" class="btn full">Kirim pengajuan</button>
+  </form>
+</section>
+</main>
+
+<footer>
+  <span class="logo"><span class="led"></span>ServisIT</span>
+  <p>Aplikasi pengelolaan layanan servis komputer. Jam layanan Senin–Sabtu, 09.00–17.00.</p>
+</footer>
+
+</body>
+</html>
